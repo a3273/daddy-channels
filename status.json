@@ -1,9 +1,9 @@
 {
   "summary": {
-    "channels_total": 28,
-    "channels_enabled": 28,
-    "streams_total": 28,
-    "streams_generated": 28,
+    "channels_total": 26,
+    "channels_enabled": 26,
+    "streams_total": 26,
+    "streams_generated": 26,
     "streams_failed": 0
   },
   "channels": {
@@ -316,32 +316,6 @@
           "source_url_configured": false,
           "status": "resolved",
           "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-suspense&p=daddy,kaizu,ntv,vavoo"
-        }
-      ]
-    },
-    "Sky Cinema Uno +24": {
-      "enabled": true,
-      "streams": [
-        {
-          "name": "DaddyLive",
-          "provider": "daddy",
-          "priority": 1,
-          "source_url_configured": false,
-          "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-crime&p=daddy,kaizu,ntv,vavoo"
-        }
-      ]
-    },
-    "Sky Cinema Due +24": {
-      "enabled": true,
-      "streams": [
-        {
-          "name": "DaddyLive",
-          "provider": "daddy",
-          "priority": 1,
-          "source_url_configured": false,
-          "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=866&p=daddy,kaizu,ntv,vavoo"
         }
       ]
     },
