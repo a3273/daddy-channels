@@ -119,6 +119,16 @@ https://resolvers.simone-scorrano-2011.workers.dev/daddy?ch=867
 #EXTVLCOPT:http-reconnect
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://resolvers.simone-scorrano-2011.workers.dev/daddy?ch=868
+#EXTINF:-1 tvg-id="Sky Cinema Uno +24" tvg-name="Sky Cinema Uno +24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-cinema-uno-it.png" group-title="Italy",Sky Cinema Uno +24
+#EXTVLCOPT:network-caching=15000
+#EXTVLCOPT:http-reconnect
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://resolvers.simone-scorrano-2011.workers.dev/daddy?ch=863
+#EXTINF:-1 tvg-id="Sky Cinema Due +24" tvg-name="Sky Cinema Due +24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-cinema-uno-it.png" group-title="Italy",Sky Cinema Due +24
+#EXTVLCOPT:network-caching=15000
+#EXTVLCOPT:http-reconnect
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://resolvers.simone-scorrano-2011.workers.dev/daddy?ch=866
 #EXTINF:-1 tvg-id="Sky Crime" tvg-name="Sky Crime" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-crime-it.png" group-title="Italy",Sky Crime
 #EXTVLCOPT:network-caching=15000
 #EXTVLCOPT:http-reconnect
