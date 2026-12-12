@@ -16,7 +16,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-24&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-24&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -29,7 +29,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-uno&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-uno&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -42,7 +42,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-calcio&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-calcio&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -55,7 +55,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-tennis&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-tennis&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-arena&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-arena&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -81,7 +81,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-basket&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-basket&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -94,7 +94,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-max&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-max&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-f1&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-f1&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -120,7 +120,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-motogp&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-motogp&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -133,7 +133,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-golf&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-golf&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -146,7 +146,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-1&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-1&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -159,7 +159,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-1&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-1&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -172,7 +172,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-2&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-2&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -185,7 +185,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-251&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-251&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -198,7 +198,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-252&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-252&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -211,7 +211,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-253&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-calcio-253&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -224,7 +224,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-uno&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-uno&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -237,7 +237,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-action&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-action&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -250,7 +250,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-comedy&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-comedy&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -263,7 +263,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-collection&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-collection&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -276,7 +276,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-romance&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-romance&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -289,7 +289,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-family&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-family&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -302,7 +302,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-drama&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-drama&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -315,7 +315,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-suspense&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-cinema-suspense&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -328,7 +328,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-crime&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-crime&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     },
@@ -341,7 +341,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-serie&p=daddy,kaizu,ntv,vavoo"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-serie&p=ntv,kaizu,vavoo,daddy"
         }
       ]
     }
