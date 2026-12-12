@@ -1,9 +1,14 @@
 """
-Provider DaddyLive - Usa il resolver Cloudflare.
+Provider DaddyLive - Usa il resolver esterno per streaming IPTV compatibile.
 
-Assetto v11.1b:
-- Cascade con NTV prima (piu' stabile), poi kaizu, vavoo, daddy.
-- Daddy HDM1 resta disponibile come fallback quando edge e' morto.
+Il resolver gestisce automaticamente:
+- Estrazione m3u8 da thedaddy.li → dembed.st
+- Riscrittura della playlist con proxy dei segmenti (/seg)
+- Gestione dei token dinamici e header Referer/Origin corretti
+- Cache edge per ridurre drasticamente le richieste all'origine
+
+VLC/Televizo vedono solo URL stabili del resolver, garantendo 
+riproduzione fluida senza blocchi IP-bound.
 """
 
 import logging
@@ -11,43 +16,55 @@ from urllib.parse import quote
 
 logger = logging.getLogger(__name__)
 
-WORKER_BASE = "https://resolvers.simone-scorrano-2011.workers.dev"
-
-ID_TO_SLUG = {
-    "869": "sky-sport-24", "461": "sky-sport-uno", "870": "sky-sport-calcio",
-    "576": "sky-sport-tennis", "462": "sky-sport-arena", "875": "sky-sport-basket",
-    "460": "sky-sport-max", "577": "sky-sport-f1", "575": "sky-sport-motogp",
-    "574": "sky-sport-golf", "877": "dazn-1", "878": "eurosport-1", "879": "eurosport-2",
-    "871": "sky-calcio-251", "872": "sky-calcio-252", "873": "sky-calcio-253",
-    "860": "sky-cinema-uno", "861": "sky-cinema-action", "862": "sky-cinema-comedy",
-    "859": "sky-cinema-collection", "864": "sky-cinema-romance", "865": "sky-cinema-family",
-    "867": "sky-cinema-drama", "868": "sky-cinema-suspense", "863": "sky-crime",
-    "880": "sky-serie", "855": "la7", "882": "rai-sport",
-}
+# Base URL del resolver che gestisce tutto il lavoro sporco
+# Questo worker fa da proxy per i segmenti, risparmiando richieste dirette 
+# e aggirando le protezioni anti-hotlinking di dembed.st
+RESOLVER_BASE = "https://resolvers.simone-scorrano-2011.workers.dev/daddy"
 
 def resolve(channel, stream):
-    query = str(stream.get("query") or "").strip()
+    """
+    Risolve uno stream DaddyLive usando il resolver esterno.
+    
+    Args:
+        channel: dict con info canale (name, logo, group, ...)
+        stream: dict con info stream (query = ID numerico DaddyLive)
+    
+    Returns:
+        dict con:
+            - url: URL stabile del resolver (m3u8 con segmenti proxyati)
+            - provider: nome provider
+            - quality: qualità stimata
+            - headers: headers per VLC (vuoti, il resolver gestisce tutto)
+            - extra_vlcopts: opzioni VLC ottimizzate per stabilità
+    
+    Raises:
+        ValueError: se la query (ID canale) è mancante
+    """
+    query = stream.get("query") or ""
     if not query:
         raise ValueError("DaddyLive: query (ID canale) mancante nello stream")
-
-    slug = stream.get("slug") or ID_TO_SLUG.get(query) or query
-
-    # NTV prima: stabile. Daddy HDM1 solo se gli altri falliscono.
-    stable_url = (
-        f"{WORKER_BASE}/live?ch={quote(str(slug))}"
-        f"&p=ntv,kaizu,vavoo,daddy"
+    
+    # Costruisci URL stabile del resolver
+    # Il resolver accetta l'ID numerico (es. 577) o lo slug (es. sky-sport-f1)
+    stable_url = f"{RESOLVER_BASE}?ch={quote(str(query))}"
+    
+    logger.info(
+        "DaddyLive: %s (ID %s) -> %s", 
+        channel.get("name", "Unknown"), 
+        query, 
+        stable_url
     )
-
-    logger.info("DaddyLive: %s (ID %s -> %s) -> %s", channel.get("name", "Unknown"), query, slug, stable_url)
-
+    
     return {
         "url": stable_url,
         "provider": "DaddyLive",
         "quality": "HD",
         "headers": {},
+        # network-caching alto per compensare eventuale latenza del proxy
+        # http-reconnect per recupero automatico in caso di micro-interruzioni
         "extra_vlcopts": [
             "network-caching=15000",
             "http-reconnect",
-            "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
         ],
     }
