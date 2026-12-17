@@ -193,22 +193,6 @@
       ]
     },
     {
-      "name": "Sky Cinema Uno +24",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-cinema-uno-it.png",
-      "group": "Italy",
-      "streams": [
-        { "name": "DaddyLive", "provider": "daddy", "priority": 1, "query": "863" }
-      ]
-    },
-    {
-      "name": "Sky Cinema Due +24",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-cinema-uno-it.png",
-      "group": "Italy",
-      "streams": [
-        { "name": "DaddyLive", "provider": "daddy", "priority": 1, "query": "866" }
-      ]
-    },
-    {
       "name": "Sky Crime",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-crime-it.png",
       "group": "Italy",
