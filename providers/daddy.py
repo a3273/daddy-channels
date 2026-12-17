@@ -19,7 +19,8 @@ logger = logging.getLogger(__name__)
 # Base URL del resolver che gestisce tutto il lavoro sporco
 # Questo worker fa da proxy per i segmenti, risparmiando richieste dirette 
 # e aggirando le protezioni anti-hotlinking di dembed.st
-RESOLVER_BASE = "https://resolvers.simone-scorrano-2011.workers.dev/daddy"
+# URL: /live?ch=<id>&p=daddy -> il worker usa SEMPRE il provider daddy.
+RESOLVER_BASE = "https://resolvers.simone-scorrano-2011.workers.dev/live"
 
 def resolve(channel, stream):
     """
@@ -46,7 +47,7 @@ def resolve(channel, stream):
     
     # Costruisci URL stabile del resolver
     # Il resolver accetta l'ID numerico (es. 577) o lo slug (es. sky-sport-f1)
-    stable_url = f"{RESOLVER_BASE}?ch={quote(str(query))}"
+    stable_url = f"{RESOLVER_BASE}?ch={quote(str(query))}&p=daddy"
     
     logger.info(
         "DaddyLive: %s (ID %s) -> %s", 
